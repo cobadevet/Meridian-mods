@@ -16,13 +16,13 @@
       "id": "cobadevet.ascensionmenu",
       "name": "Ascension Menu",
       "author": "cobadevet",
-      "description": "Windows editor for 0.14.13 with Beast and spirit forms, Dao fusion and pill controls. Use a clean copy with Heaven Defier disabled.",
+      "description": "Windows editor for 0.14.14 with Beast and spirit forms, herb families and pill controls. Use a clean copy with Heaven Defier disabled.",
       "repo": "cobadevet/AscensionMenu",
       "asset": "AscensionMenu-Meridian-*.zip",
       "prerelease": true,
       "tags": ["editor", "character"],
       "meridian": "0.3.5",
-      "games": ["0.14.13"],
+      "games": ["0.14.14"],
       "homepage": "https://github.com/cobadevet/AscensionMenu/tree/main/Meridian"
     }
   ]
